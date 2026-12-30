@@ -1,19 +1,15 @@
 # Lustrine support
 
-Something wrong, or an idea? [Open an issue](https://github.com/H4zeem/lustrine-support/issues/new).
+**[Report a problem or share an idea](https://github.com/H4zeem/lustrine-support/issues/new/choose)**
 
-**Helpful to include**
+Issues are public, so read the report from **Settings > About > Check** before you paste it.
 
-- Your Windows version
-- What you did, what you expected and what happened
-- The report from **Settings > About > Check**. Read it first: issues here are public.
-
-**Quick answers**
+## Quick answers
 
 - **Open settings:** click the Lustrine icon next to the clock in the taskbar.
 - **Open search:** Alt+Space. Change it in Settings > Search.
 - **Turn off the notch, widgets or wallpaper:** each has a switch at the top of its page in Settings.
-- **Taskbar or icons gone:** Zen mode is on. Close Lustrine and they come back.
-- **Refunds and purchases:** Microsoft handles them, see your Microsoft account's order history.
+- **Taskbar or icons gone:** turn off Zen, "Hide desktop icons" and "Hide the taskbar" in Settings > Extras. Closing Lustrine brings them back too.
+- **Refunds and purchases:** Microsoft handles them, see your [order history](https://account.microsoft.com/billing/orders).
 
-[Privacy policy](PRIVACY.md)
+[Privacy policy](PRIVACY.md) · [Get Lustrine](https://apps.microsoft.com/detail/9NF903RQ4KMZ)

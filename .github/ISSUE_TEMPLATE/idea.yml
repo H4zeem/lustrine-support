@@ -1,0 +1,9 @@
+name: Idea
+description: Something Lustrine should do, or do better
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
