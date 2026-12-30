@@ -1,0 +1,24 @@
+name: Something is wrong
+description: A bug, a crash or something that looks off
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you got. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win+R and type winver.
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: From Settings > About > Check. Read it first, issues here are public.
+      render: text
